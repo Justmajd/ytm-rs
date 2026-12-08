@@ -24,6 +24,8 @@
   </p>
 </div>
 
+> **This fork adds an Android app:** a phone-first ytm-rs with the full browse, play, lyrics and library experience, and jams that phones and desktops share. See [mobile/android](mobile/android/README.md).
+
 <p align="center">
   <img src="docs/readme/v2/hero.jpg" alt="ytm-rs playing Espresso by Sabrina Carpenter with synced lyrics in the Apple Music theme, in front of the Home page, with the mini player floating over both" width="100%">
 </p>
